@@ -1,37 +1,18 @@
 ![Sales dashboard](sales-dashboard.jpg)
 
+![Financial complaints dashboard](complaints-dashboard.jpg)
+
 # Sales and Complaint Analysis (Tableau)
 
-Two Tableau workbooks: one on sales orders, one on financial consumer complaints. Each is built on a single data source and saved as a packaged workbook, so the data travels inside the file.
+Two Tableau dashboards on two different datasets: sales orders, and financial consumer complaints. Each is a packaged workbook (`.twbx`), so the data travels inside the file.
 
-## The two workbooks
+## Sales dashboard
 
-### `Sales Dashboard.twbx`
+`Sales Dashboard.twbx`, built on the Superstore sample orders dataset - the standard Tableau teaching data of orders, customers, segments, shipping and regions. Six views on one page: sales by sub-category (bar), sales by segment (stacked bar), a region-and-state hierarchy with profit and sales for each state, sales by month of order date from 2014 to 2018 (line), share of sales by region (pie), and orders plotted across the United States (symbol map).
 
-Built on the Superstore sample orders dataset - the standard Tableau teaching data of orders, customers, segments, shipping and regions.
+## Financial complaints dashboard
 
-The dashboard gathers these views on one page:
-
-- **Bar Chart** - sales by sub-category.
-- **Stacked Bar Chart** - sales by segment: Consumer, Corporate and Home Office.
-- **Hierarchy** - region and state, with profit and sales for each state.
-- **Line Chart** - sales by month of order date, 2014 to 2018.
-- **Pie Chart** - share of sales by region.
-- **Symbol Map** - orders plotted across the United States.
-
-### `Financial Consumer Complaints.twbx`
-
-Built on a financial consumer complaints dataset: complaint ID, date submitted, product and sub-product, issue and sub-issue, company, state, tags, how it was submitted, and the company's response.
-
-Worksheets:
-
-- **Total Complaints** - complaint count over time.
-- **Complaints By Product** - complaints per product.
-- **Complaints By Issue** - complaints per issue.
-- **Complaints By Media** and **Complaints By Media 1** - complaints by the channel they were submitted through.
-- **Timely Response** and **Resolved at no Cost** - response measures.
-- **% Consumer Disputed** - share of complaints disputed, as a pie.
-- **In Progress** - complaints still open.
+`Financial Consumer Complaints.twbx`, built on a financial consumer complaints dataset: complaint ID, date submitted, product and sub-product, issue and sub-issue, company, state, tags, how it was submitted and the company's response. Four KPI cards across the top - total complaints 75,513, timely response 98.1%, in progress 283, resolved at no cost 84.5% - with a state filter for the whole page. Below them: complaints by issue, complaints by the channel they came in through, complaints by product, and a donut of the disputed share.
 
 ## Opening them
 
@@ -44,4 +25,4 @@ Both files are packaged Tableau workbooks (`.twbx`), so the data is inside them.
 
 ## Tools
 
-Tableau: bar, stacked bar, line, pie and map views, calculated measures, hierarchy drill-downs and measure names.
+Tableau: bar, stacked bar, line, pie and map views, calculated fields, hierarchy drill-downs and dashboard actions.
