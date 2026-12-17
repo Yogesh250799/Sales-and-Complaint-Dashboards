@@ -1,14 +1,8 @@
-![Sales dashboard](sales-dashboard.jpg)
-
 ![Financial complaints dashboard](complaints-dashboard.jpg)
 
 # Sales and Complaint Analysis (Tableau)
 
-Two Tableau dashboards on two different datasets: sales orders, and financial consumer complaints. Each is a packaged workbook (`.twbx`), so the data travels inside the file.
-
-## Sales dashboard
-
-`Sales Dashboard.twbx`, built on the Superstore sample orders dataset - the standard Tableau teaching data of orders, customers, segments, shipping and regions. Six views on one page: sales by sub-category (bar), sales by segment (stacked bar), a region-and-state hierarchy with profit and sales for each state, sales by month of order date from 2014 to 2018 (line), share of sales by region (pie), and orders plotted across the United States (symbol map).
+Two packaged Tableau workbooks (`.twbx`), so the data travels inside each file: a sales workbook built on Superstore orders, and the financial complaints dashboard below.
 
 ## Financial complaints dashboard
 
